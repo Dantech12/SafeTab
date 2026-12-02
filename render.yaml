@@ -32,7 +32,7 @@ services:
       - key: BILLING_CURRENCY
         value: GHS
       - key: PLAN_INDIVIDUAL_AMOUNT
-        value: "6000"
+        value: "100"           # TEMPORARY: GHS 1 test price. Set back to "6000" (GHS 60) after the test.
       - key: PLAN_ORGANIZATION_AMOUNT
         value: "24000"
       # --- Android Enterprise ---
